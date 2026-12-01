@@ -5,11 +5,13 @@ AssetOrigin:
   productId: 43449
   packageName: Raven - MOBA UI
   packageVersion: 3.1
-  assetPath: Assets/My Production Line/Raven Multiplayer Online Battle Arena UI/Sliced/Content
-    Panel/Store Tab/drop-down_highlight.png
+  assetPath: Assets/My Production Line/Raven Multiplayer Online Battle Arena UI/Sliced/Content Panel/Store Tab/drop-down_highlight.png
   uploadId: 318535
 TextureImporter:
-  internalIDToNameTable: []
+  internalIDToNameTable:
+  - first:
+      213: 2991476830870659526
+    second: drop-down_highlight_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -61,7 +63,9 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationMethod: 0
   spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
@@ -129,7 +133,29 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 1
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: drop-down_highlight_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 199
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6c16bd1045cd38920800000000000000
+      internalID: 2991476830870659526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []

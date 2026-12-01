@@ -5,11 +5,13 @@ AssetOrigin:
   productId: 43449
   packageName: Raven - MOBA UI
   packageVersion: 3.1
-  assetPath: Assets/My Production Line/Raven Multiplayer Online Battle Arena UI/Sliced/Content
-    Panel/Store Tab/hero_portrait_8.png
+  assetPath: Assets/My Production Line/Raven Multiplayer Online Battle Arena UI/Sliced/Content Panel/Store Tab/hero_portrait_8.png
   uploadId: 318535
 TextureImporter:
-  internalIDToNameTable: []
+  internalIDToNameTable:
+  - first:
+      213: 46813338110462188
+    second: hero_portrait_8_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -61,7 +63,9 @@ TextureImporter:
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
   alphaIsTransparency: 1
+  spriteTessellationMethod: 0
   spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
   textureType: 8
   textureShape: 1
   singleChannelComponent: 0
@@ -129,7 +133,29 @@ TextureImporter:
     forceMaximumCompressionQuality_BC6H_BC7: 1
   spriteSheet:
     serializedVersion: 2
-    sprites: []
+    sprites:
+    - serializedVersion: 2
+      name: hero_portrait_8_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 180
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce803d4ab7056a000800000000000000
+      internalID: 46813338110462188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
     outline: []
     customData: 
     physicsShape: []
